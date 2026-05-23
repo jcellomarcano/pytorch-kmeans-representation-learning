@@ -137,7 +137,6 @@ The checkpoint automatically stores the feature mode and any necessary embedding
 1. **Clone the repository**:
    ```bash
    git clone <repo_url>
-   cd proyecto-3-clustering-em2023-samuel-jesus
    ```
 
 2. **Install Dependencies**:
